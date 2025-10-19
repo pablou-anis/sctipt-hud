@@ -1,0 +1,89 @@
+{
+  "pl_drugdealerv2": {
+    "version": "1.3.7",
+    "notes": [
+      "Fixed OX Inventory Item Checking Issue",
+      "Moved Item Checking Events to unlocked File"
+    ]
+  },
+  "pl_uwucafe": {
+    "version": "2.0.8",
+    "notes": [
+      "Stuck on Chair Fixed"
+    ]
+  },
+  "pl_burgershot": {
+    "version": "2.1.7",
+    "notes": [
+      "Stuck on Chair Fixed"
+    ]
+  },
+  "pl_pizzathis": {
+    "version": "2.0.2",
+    "notes": [
+      "Stuck on Chair Fixed"
+    ]
+  },
+  "pl_koi": {
+    "version": "1.0.3",
+    "notes": [
+      "Fix wrong items in fridge"
+    ]
+  },
+  "pl_hud": {
+    "version": "1.0.0",
+    "notes": [
+      ""
+    ]
+  },
+  "pl_diner": {
+    "version": "1.0.2",
+    "notes": [
+      "Stuck on Chair Fixed"
+    ]
+  },
+  "pl_beanmachine": {
+    "version": "2.0.3",
+    "notes": [
+      "Stuck on Chair Fixed"
+    ]
+  },
+  "pl_upantom": {
+    "version": "2.0.1",
+    "notes": [
+      "Improve Coordinates for QB-Target"
+    ]
+  },
+  "pl_hornyburgers": {
+    "version": "2.0.1",
+    "notes": [
+      "Improve Coordinates for QB-Target"
+    ]
+  },
+  "pl_pearls": {
+    "version": "2.0.1",
+    "notes": [
+      "Improve Coordinates for QB-Target"
+    ]
+  },
+  "pl_tacoshop": {
+    "version": "2.0.2",
+    "notes": [
+      "Added Missing Emotes"
+    ]
+  },
+  "pl_halloween": {
+    "version": "2.0.0",
+    "notes": [
+      ""
+    ]
+  },
+  "pl_rustybrowns": {
+    "version": "2.0.0",
+    "notes": [
+      ""
+    ]
+  },
+  "pl_bubblegumcafe": "1.0.0",
+  "pl_wheelclamper":"1.0.0",
+}
